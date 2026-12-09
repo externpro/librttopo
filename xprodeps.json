@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "catalog": "externpro/librttopo",
+  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
+  "nodes": {
+    "librttopo": {"repo": "github.com/externpro/librttopo", "tag": "xpv1.1.0.6", "manifest_sha256": "a16f582bb86803f2441dcea7df48b36aa29dbb1e049581e87a20c86bdaca33d2", "origin": "catalog", "desc": "RT Topology Library exposes an API to create and manage standard topologies using user-provided data stores", "license": "[GPL-2.0-or-later](https://github.com/CGX-GROUP/librttopo/blob/master/COPYING 'GNU General Public License v2.0 or later')", "web": "https://git.osgeo.org/gitea/rttopo/librttopo", "upstream": "github.com/CGX-GROUP/librttopo", "xpdiff": "auto", "base": "librttopo-1.1.0"},
+    "geos": {"repo": "github.com/externpro/geos", "tag": "xpv3.14.1.1", "manifest_sha256": "ad30687a30dd3da819f46a626caa44f46b3bac50b06b7f92d81d779d3773e9f3", "origin": "catalog", "desc": "C/C++ library for computational geometry with a focus on algorithms used in geographic information systems (GIS) software", "license": "[LGPL-2.1-only](https://trac.osgeo.org/geos/ 'LGPL version 2.1')", "web": "https://libgeos.org", "upstream": "github.com/libgeos/geos", "xpdiff": "patch", "base": "3.14.1"}
+  },
+  "edges": [
+    {"dependent": "librttopo", "dependency": "geos", "kind": "dep", "expected": {"repo": "github.com/externpro/geos", "tag": "xpv3.14.1.1", "manifest_sha256": "ad30687a30dd3da819f46a626caa44f46b3bac50b06b7f92d81d779d3773e9f3"}, "mismatch": false}
+  ]
+}
